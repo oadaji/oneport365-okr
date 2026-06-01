@@ -1,0 +1,28 @@
+:root {
+  --dark-green: #1a2d1c;
+  --accent: #7AB648;
+  --accent-light: #e8f5e0;
+  --bg: #f0f4f0;
+  --surface: #ffffff;
+  --border: #e4e8e4;
+  --text: #1a2d1c;
+  --text-muted: #6b7c6b;
+  --status-on-track: #22c55e;
+  --status-at-risk: #f59e0b;
+  --status-off-track: #ef4444;
+  --status-completed: #7AB648;
+  --status-draft: #94a3b8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c4cec4; border-radius: 3px; }
